@@ -55,18 +55,19 @@ Hardware protection is essential: a wireless disconnection can leave a dimmer ho
 
 **For animal enclosures, a dedicated dimming reptile thermostat (Herpstat, Vivarium Electronics or Habistat) is recommended as the primary controller.**
 
-Requirements
+**Requirements**
 
 Home Assistant 2025.8 or newer.
 
-Development
+**Development**
+```
 sh
 pip install -r requirements_test.txt
 pytest
-
+```
 
 Tests, hassfest and Marketplace (previously HACS) validation run on every push.
 
-Licence
+**Licence**
 
 MIT
